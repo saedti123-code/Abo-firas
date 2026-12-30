@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بيتزا ومعجنات أبو فراس السيوفي | حمص - سوريا</title>
+  <meta name="description" content="بيتزا ومعجنات أبو فراس السيوفي في حمص، سوريا. أشهى المناقيش، البيتزا، المعجنات والصفيحة. جلوس خارجي وتناول في المطعم. اتصل أو راسلنا عبر واتساب." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #b91c1c;
+      --red-dark: #7f1d1d;
+      --gold: #f59e0b;
+      --gold-light: #fef3c7;
+      --bg: #fffbf5;
+      --card: #ffffff;
+      --dark: #1c1917;
+      --muted: #57534e;
+      --border: #f1e6d8;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #128C7E;
+      --shadow: 0 10px 30px rgba(28, 25, 23, 0.08);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Tajawal', 'Cairo', sans-serif;
+      background-color: var(--bg);
+      color: var(--dark);
+      line-height: 1.7;
+      padding-bottom: 80px; /* مساحة للشريط العائم في الجوال */
+    }
+
+    h1, h2, h3, h4, .brand-name {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* شريط التنقل */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--red), var(--gold));
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 10px rgba(185, 28, 28, 0.25);
+      flex-shrink: 0;
+    }
+
+    .logo-text h1 {
+      font-size: 1.15rem;
+      color: var(--red-dark);
+      line-height: 1.2;
+    }
+
+    .logo-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--red);
+    }
+
+    .nav-cta {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-phone {
+      background: var(--red);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(185, 28, 28, 0.3);
+    }
+
+    .btn-phone:hover {
+      background: var(--red-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--red-dark);
+      border: 2px solid var(--red);
+    }
+
+    .btn-outline:hover {
+      background: var(--red);
+      color: #fff;
+    }
+
+    /* القسم الرئيسي Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #450a0a 0%, #991b1b 55%, #b45309 100%);
+      color: #fff;
+      padding: 65px 20px 80px;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      backdrop-filter: blur(6px);
+    }
+
+    .rating-pill .stars {
+      color: #fbbf24;
+      letter-spacing: 2px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #fde68a;
+      margin-bottom: 26px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.9rem;
+      color: #fef3c7;
+    }
+
+    .hero-features span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius);
+      padding: 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      color: #fde68a;
+    }
+
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .info-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    /* شريط الثقة */
+    .stats-bar {
+      background: var(--card);
+      max-width: 1100px;
+      margin: -36px auto 0;
+      position: relative;
+      z-index: 5;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 22px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      text-align: center;
+    }
+
+    .stat-item strong {
+      display: block;
+      font-size: 1.45rem;
+      color: var(--red);
+      font-family: 'Cairo', sans-serif;
+    }
+
+    .stat-item span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* العناوين العامة للأقسام */
+    section {
+      padding: 65px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-header span {
+      color: var(--red);
+      font-weight: 700;
+      font-size: 0.9rem;
+      background: var(--gold-light);
+      padding: 4px 12px;
+      border-radius: 50px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      color: var(--dark);
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    /* قسم المنيو */
+    .menu-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .tab-btn {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-family: 'Tajawal', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+      box-shadow: 0 4px 12px rgba(185, 28, 28, 0.25);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .menu-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .menu-item .item-name {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .menu-item .item-tag {
+      font-size: 0.75rem;
+      background: var(--gold-light);
+      color: #92400e;
+      padding: 3px 8px;
+      border-radius: 50px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .menu-note {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      background: #fff;
+      border: 1px dashed var(--red);
+      padding: 12px 18px;
+      border-radius: 12px;
+    }
+
+    /* معرض الصور */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-card {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      transition: transform 0.25s;
+      cursor: pointer;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 14px 16px;
+    }
+
+    .gallery-caption h4 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+      color: var(--red-dark);
+    }
+
+    .gallery-caption p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* قسم الآراء */
+    .reviews-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .rating-summary {
+      background: linear-gradient(135deg, var(--red-dark), var(--red));
+      color: #fff;
+      padding: 32px;
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .rating-summary .score {
+      font-size: 3.4rem;
+      font-weight: 800;
+      font-family: 'Cairo', sans-serif;
+      line-height: 1;
+    }
+
+    .rating-summary .stars {
+      color: #fbbf24;
+      font-size: 1.5rem;
+      margin: 8px 0;
+    }
+
+    .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-card .quote {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin: 14px 0 20px;
+      position: relative;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* قسم الموقع والتواصل */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-card h3 {
+      margin-bottom: 18px;
+      color: var(--red-dark);
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--gold-light);
+      color: var(--red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    /* الفوتر */
+    footer {
+      background: var(--dark);
+      color: #d6d3d1;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-brand h4 {
+      color: #fff;
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+
+    /* الشريط العائم السفلي للاتصال والواتساب */
+    .floating-bar {
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      z-index: 2000;
+      background: rgba(255, 255, 255, 0.96);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.08);
+    }
+
+    .floating-bar .btn {
+      flex: 1;
+      max-width: 260px;
+      padding: 12px 16px;
+      font-size: 0.98rem;
+    }
+
+    /* نافذة تكبير الصور Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 3000;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 92%;
+      max-height: 85vh;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: #fff;
+      color: var(--dark);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    /* استجابة الشاشات */
+    @media (max-width: 900px) {
+      .hero-container,
+      .reviews-wrapper,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-bar {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 20px 14px 0;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .logo-text h1 {
+        font-size: 1rem;
+      }
+      .nav-cta .btn-outline {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شريط التنقل -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-badge">أبو فراس</div>
+        <div class="logo-text">
+          <h1>بيتزا ومعجنات أبو فراس السيوفي</h1>
+          <span>حمص - شارع البرازيل</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#menu">المنيو</a>
+        <a href="#gallery">معرض الصور</a>
+        <a href="#reviews">آراء العملاء</a>
+        <a href="#contact">الموقع والتواصل</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="https://wa.me/963952588700?text=مرحباً%20بيتزا%20ومعجنات%20أبو%20فراس%20السيوفي،%20أريد%20الاستفسار%20عن%20المنيو%20والطلب" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          واتساب
+        </a>
+        <a href="tel:0952588700" class="btn btn-phone">
+          اتصل الآن
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي Hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <div>
+        <div class="rating-pill">
+          <span class="stars">★★★★★</span>
+          <span>تقييم 4.4 على خرائط جوجل (31 مراجعة) · توصية 100%</span>
+        </div>
+        <h2>أصالة المعجنات والبيتزا في قلب حمص</h2>
+        <p>
+          مناقيش طازجة ساخنة، بيتزا بعجينة ذهبية، وصواني ضيافة مشكّلة على أصولها. مكونات يومية طازجة وجودة يعرفها أهل حمص.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/963952588700?text=مرحباً%20أبو%20فراس%20السيوفي،%20أريد%20الطلب%20عبر%20واتساب" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            اطلب الآن عبر واتساب
+          </a>
+          <a href="tel:0952588700" class="btn btn-outline" style="background:#fff;">
+            اتصل بالمطعم مباشرة
+          </a>
+          <a href="#menu" class="btn" style="background:rgba(255,255,255,0.2); color:#fff; border:1px solid rgba(255,255,255,0.35);">
+            تصفح المنيو
+          </a>
+        </div>
+
+        <div class="hero-features">
+          <span>✔ جلوس خارجي (Outdoor seating)</span>
+          <span>✔ تناول الطعام في المطعم (Dine-in)</span>
+          <span>✔ طلبات خارجية وتوصيل</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>معلومات سريعة</h3>
+        <ul class="info-list">
+          <li><strong>العنوان:</strong> شارع البرازيل، شارع الفرن الآلي، جانب مول عون، حمص، سوريا</li>
+          <li><strong>الهواتف:</strong> <span dir="ltr">0952588700</span> / <span dir="ltr">0932117021</span> / <span dir="ltr">700 588 0952</span></li>
+          <li><strong>الإيميل:</strong> mrhf1980@gmail.com</li>
+          <li><strong>المتابعون:</strong> +58 ألف متابع على فيسبوك</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط الأرقام والثقة -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <strong>4.4 ★</strong>
+      <span>تقييم Google (31 مراجعة)</span>
+    </div>
+    <div class="stat-item">
+      <strong>100%</strong>
+      <span>نسبة التوصية (14 تقييم فيسبوك)</span>
+    </div>
+    <div class="stat-item">
+      <strong>+58K</strong>
+      <span>متابع على فيسبوك</span>
+    </div>
+    <div class="stat-item">
+      <strong>طازج يومياً</strong>
+      <span>عجينة ومكونات ممتازة</span>
+    </div>
+  </div>
+
+  <!-- قسم المنيو -->
+  <section id="menu">
+    <div class="section-header">
+      <span>قائمة الطعام</span>
+      <h2>منيو بيتزا ومعجنات أبو فراس السيوفي</h2>
+      <p>اختر التصنيف لاستعراض الأصناف المتوفرة</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-cat="all">الكل</button>
+      <button class="tab-btn" data-cat="manaqeesh1">المناقيش (1)</button>
+      <button class="tab-btn" data-cat="manaqeesh2">المناقيش (2)</button>
+      <button class="tab-btn" data-cat="pizza">البيتزا</button>
+      <button class="tab-btn" data-cat="pastry">المعجنات والصفيحة</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- سيتم توليد العناصر بواسطة JS -->
+    </div>
+
+    <div class="menu-note">
+      للاستفسار عن الأسعار أو طلب أصناف خاصة، تواصل معنا مباشرة عبر
+      <a href="https://wa.me/963952588700" target="_blank" style="color:var(--red); font-weight:700; text-decoration:underline;">واتساب</a>
+      أو اتصل على
+      <a href="tel:0952588700" style="color:var(--red); font-weight:700; text-decoration:underline;">0952588700</a>.
+    </div>
+  </section>
+
+  <!-- معرض الصور -->
+  <section id="gallery">
+    <div class="section-header">
+      <span>معرض الصور</span>
+      <h2>أطباقنا وصواني الضيافة المميزة</h2>
+      <p>صور حقيقية من مطبخ أبو فراس السيوفي (اضغط على أي صورة لتكبيرها)</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-card" onclick="openLightbox(this)">
+        <img src="gallery-1.jpg" alt="صواني مناقيش اللبنة بالنعناع والزيتون" onerror="this.src='https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=900&q=80'">
+        <div class="gallery-caption">
+          <h4>مناقيش اللبنة بالنعناع والزيتون</h4>
+          <p>صواني طازجة مزينة باللبنة والطماطم والخيار والزيتون والنعناع الأخضر.</p>
+        </div>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox(this)">
+        <img src="gallery-2.jpg" alt="صينية الفطائر والمعجنات المثلثة" onerror="this.src='https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=900&q=80'">
+        <div class="gallery-caption">
+          <h4>صينية السمبوسك والفطائر المشكلة</h4>
+          <p>معجنات مثلثة ذهبية مخبوزة بعناية على الحجر.</p>
+        </div>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox(this)">
+        <img src="gallery-3.jpg" alt="بيتزا أبو فراس الخاصة المضفورة" onerror="this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80'">
+        <div class="gallery-caption">
+          <h4>بيتزا أبو فراس الخاصة (عجينة مضفورة)</h4>
+          <p>بيتزا دائرية كبيرة بحواف مضفورة محشوة، مزينة بالفطر والزيتون والفليفلة.</p>
+        </div>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox(this)">
+        <img src="gallery-4.jpg" alt="طبق المعجنات المشكل باللحمة والجبنة" onerror="this.src='https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80'">
+        <div class="gallery-caption">
+          <h4>معجنات مشكلة بالجبنة واللحمة</h4>
+          <p>مثلثات بالجبنة الذائبة حول مركز غني باللحمة الحارة.</p>
+        </div>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox(this)">
+        <img src="gallery-5.jpg" alt="ميني بيتزا بالسجق والببروني" onerror="this.src='https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=900&q=80'">
+        <div class="gallery-caption">
+          <h4>ميني بيتزا بالسجق/الببروني</h4>
+          <p>قطع ميني بيتزا دائرية مغطاة بصلصة الطماطم والجبنة الذائبة وشرائح السجق.</p>
+        </div>
+      </div>
+
+      <div class="gallery-card" onclick="openLightbox(this)">
+        <img src="gallery-6.jpg" alt="صينية الضيافة الكبيرة المشكلة من أبو فراس السيوفي" onerror="this.src='https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=80'">
+        <div class="gallery-caption">
+          <h4>صينية الضيافة الكبيرة المشكّلة</h4>
+          <p>تشكيلة فاخرة من كافة أنواع المناقيش والبيتزا مع اللبنة والنعناع بالوسط.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الآراء -->
+  <section id="reviews">
+    <div class="section-header">
+      <span>آراء العملاء</span>
+      <h2>ماذا يقول زبائننا الكرام؟</h2>
+    </div>
+
+    <div class="reviews-wrapper">
+      <div class="rating-summary">
+        <div class="score">4.4</div>
+        <div class="stars">★★★★★</div>
+        <p>بناءً على 31 مراجعة على خرائط جوجل<br>و 100% توصية من 14 تقييم على فيسبوك</p>
+      </div>
+
+      <div class="review-card">
+        <div>
+          <span style="color:#f59e0b; font-size:1.2rem;">★★★★★</span>
+          <p class="quote">
+            "أطيب معجنات بكل حمص ...ما بتلاقيها إلا عنده ...عنجد الله يباركله"
+          </p>
+        </div>
+        <div class="reviewer">
+          <strong>ALI JNIDI</strong>
+          <span>43 مراجعة في حمص · قبل 4 سنوات</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الموقع والتواصل -->
+  <section id="contact">
+    <div class="section-header">
+      <span>الموقع والتواصل</span>
+      <h2>زورونا أو اطلبوا مباشرة</h2>
+      <p>نحن في خدمتكم يومياً في قلب حمص</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>بيانات التواصل والعنوان</h3>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>العنوان:</strong><br>
+            شارع البرازيل، شارع الفرن الآلي، جانب مول عون، حمص، سوريا<br>
+            <small style="color:var(--muted);">Plus Code: PM9W+29W, Homs, Syria</small>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>أرقام الهاتف:</strong><br>
+            <a href="tel:0952588700" dir="ltr" style="color:var(--red); font-weight:700;">0952588700</a> /
+            <a href="tel:0932117021" dir="ltr" style="color:var(--red); font-weight:700;">0932117021</a> /
+            <a href="tel:7005880952" dir="ltr" style="color:var(--red); font-weight:700;">700 588 0952</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <strong>البريد الإلكتروني:</strong><br>
+            <a href="mailto:mrhf1980@gmail.com">mrhf1980@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <strong>الطلب السريع:</strong><br>
+            <div style="display:flex; gap:10px; margin-top:8px; flex-wrap:wrap;">
+              <a href="https://wa.me/963952588700?text=مرحباً%20أبو%20فراس%20السيوفي،%20أريد%20الطلب" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                مراسلة واتساب فورية
+              </a>
+              <a href="tel:0952588700" class="btn btn-phone">
+                اتصال هاتفي فوري
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <iframe
+        class="map-frame"
+        src="https://www.google.com/maps?q=PM9W%2B29W+Homs+Syria&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="موقع بيتزا ومعجنات أبو فراس السيوفي على الخريطة">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h4>بيتزا ومعجنات أبو فراس السيوفي</h4>
+        <p>حمص - شارع البرازيل، جانب مول عون · جميع الحقوق محفوظة © 2025</p>
+      </div>
+      <div style="display:flex; gap:12px;">
+        <a href="https://wa.me/963952588700" target="_blank" rel="noopener" class="btn btn-whatsapp">واتساب</a>
+        <a href="tel:0952588700" class="btn btn-phone">اتصل الآن</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- الشريط العائم الثابت للجوال والكمبيوتر -->
+  <div class="floating-bar">
+    <a href="https://wa.me/963952588700?text=مرحباً%20بيتزا%20ومعجنات%20أبو%20فراس%20السيوفي،%20أريد%20الاستفسار%20والطلب" target="_blank" rel="noopener" class="btn btn-whatsapp">
+      💬 واتساب فوري
+    </a>
+    <a href="tel:0952588700" class="btn btn-phone">
+      📞 اتصل الآن
+    </a>
+  </div>
+
+  <!-- نافذة تكبير الصور -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="إغلاق">✕</button>
+    <img id="lightboxImg" src="" alt="صورة مكبرة">
+  </div>
+
+  <script>
+    // بيانات المنيو الكاملة (بدون أسعار حسب الطلب)
+    const menuItems = [
+      // المناقيش 1
+      { name: "زعتر", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "زعتر + حر", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "حر", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "جبنة", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "جبنة + حر", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "جبنة + زعتر", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "شوكولا", cat: "manaqeesh1", tag: "مناقيش" },
+      { name: "قشقوان", cat: "manaqeesh1", tag: "مناقيش" },
+
+      // المناقيش 2
+      { name: "قريشة", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "لبنة + زيتون", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "مرتديلا", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "مرتديلا وقشقوان", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "زيتون وقشقوان", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "جبنة + قشقوان", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "زيتون + قشقوان + بقدونس", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "خضرة + زعتر", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "خضرة وقشقوان", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+      { name: "خضرة وزيتون", cat: "manaqeesh2", tag: "مناقيش مميزة" },
+
+      // البيتزا
+      { name: "بيتزا صغيرة", cat: "pizza", tag: "بيتزا" },
+      { name: "بيتزا وسط", cat: "pizza", tag: "بيتزا" },
+      { name: "بيتزا كبيرة", cat: "pizza", tag: "بيتزا" },
+      { name: "بيتزا وسط خضار", cat: "pizza", tag: "بيتزا" },
+      { name: "بيتزا كبيرة دبل", cat: "pizza", tag: "بيتزا" },
+      { name: "عجين منقوشة", cat: "pizza", tag: "بيتزا" },
+      { name: "قشقوان", cat: "pizza", tag: "بيتزا" },
+      { name: "مرتديلا + حر", cat: "pizza", tag: "بيتزا" },
+
+      // المعجنات والصفيحة
+      { name: "جبنة", cat: "pastry", tag: "معجنات" },
+      { name: "قريشة", cat: "pastry", tag: "معجنات" },
+      { name: "زيتون", cat: "pastry", tag: "معجنات" },
+      { name: "سبانخ", cat: "pastry", tag: "معجنات" },
+      { name: "بيتزا", cat: "pastry", tag: "معجنات" },
+      { name: "حر", cat: "pastry", tag: "معجنات" },
+      { name: "مرتديلا", cat: "pastry", tag: "معجنات" },
+      { name: "خضرة ومرتديلا", cat: "pastry", tag: "معجنات" },
+      { name: "كيلو الصفيحة (العدد 65 - 75) + قشقوان", cat: "pastry", tag: "كيلو / عائلي" }
+    ];
+
+    const menuGrid = document.getElementById("menuGrid");
+    const tabBtns = document.querySelectorAll(".tab-btn");
+
+    function renderMenu(category = "all") {
+      menuGrid.innerHTML = "";
+      const filtered = category === "all"
+        ? menuItems
+        : menuItems.filter(item => item.cat === category);
+
+      filtered.forEach(item => {
+        const div = document.createElement("div");
+        div.className = "menu-item";
+        div.innerHTML = `
+          <span class="item-name">${item.name}</span>
+          <span class="item-tag">${item.tag}</span>
+        `;
+        menuGrid.appendChild(div);
+      });
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderMenu(btn.dataset.cat);
+      });
+    });
+
+    renderMenu();
+
+    // تكبير الصور
+    function openLightbox(card) {
+      const img = card.querySelector("img");
+      document.getElementById("lightboxImg").src = img.src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+  </script>
+</body>
+</html>
